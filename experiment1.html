@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Employee Registration Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<h2 align="center">Employee Registration Form</h2>
+
+<form method="post" action="#">
+<fieldset border="" style="width: 100%; margin: auto; padding: 20px;">
+    <legend><strong>Registration form</strong></legend>
+    
+    <table border="1" cellpadding="5" align="center">
+        <tr >
+            <td colspan="2"><label><input type="radio" name="title" value="Mr"> Mr.</label>
+            <label><input type="radio" name="title" value="Mrs"> Mrs.</label>
+            <label><input type="radio" name="title" value="Ms"> Ms.</label></td>
+        </tr>
+
+
+        <tr>
+            <td><label for="firstName">First Name:</label></td>
+            <td><input id="firstName" type="text" placeholder="First name" required></td>
+        </tr>
+
+        <tr>
+            <td><label for="lastName">Last Name:</label></td>
+            <td><input id="lastName" type="text" placeholder="Last name" required></td>
+        </tr>
+
+        <tr>
+            <td><label for="doj">Date of Joining:</label></td>
+            <td><input id="doj" type="date" required></td>
+        </tr>
+
+        <tr>
+            <td><label for="addr1">Mail Address 1:</label></td>
+            <td><input id="addr1" type="text" placeholder="Address line 1"></td>
+        </tr>
+
+        <tr>
+            <td><label for="addr2">Mail Address 2:</label></td>
+            <td><input id="addr2" type="email" placeholder="Address line 2"></td>
+        </tr>
+
+        <tr>
+            <td><label for="city">City:</label></td>
+            <td><input id="city" type="text" placeholder="City"></td>
+        </tr>
+
+        <tr>
+            <td><label for="state">State:</label></td>
+            <td>
+                <select id="state" required>
+                    <option value="">-----Select State-----</option>
+                    <option value="Madhya Pradesh">Madhya Pradesh</option>
+                    <option value="Maharashtra">Maharashtra</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Gujarat">Gujarat</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="zip">Zip:</label></td>
+            <td><input id="zip" type="text" placeholder="Zip code"></td>
+        </tr>
+
+        <tr>
+            <td><label for="email">Email:</label></td>
+            <td><input id="email" type="email" placeholder="Enter email" required></td>
+        </tr>
+
+        <tr>
+            <td><label for="mobile">Mobile:</label></td>
+            <td><input id="mobile" type="tel" placeholder="Enter mobile number" required></td>
+        </tr>
+
+        <tr>
+            <td><label for="photo">Upload Photo:</label></td>
+            <td><input id="photo" type="file" accept="image/*"></td>
+        </tr>
+
+    
+        <tr>
+            <td><label for="additionalInfo">Additional Info:</label></td>
+            <td><textarea id="additionalInfo" rows="5" cols="50" placeholder="Enter any additional information..."></textarea></td>
+        </tr>
+        <tr>
+            <td><input type="submit" value="Submit"></td>
+            <td><input type="reset" value="Reset"></td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
